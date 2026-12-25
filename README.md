@@ -41,6 +41,19 @@ The app is designed as a first-line market-monitoring tool. A sharp movement is 
 ## Limitations
 The public monthly aggregate series does not expose shipment IDs, containers, carrier SLAs, customs declarations or live vessel positions. Therefore, this project does not claim live shipment visibility, shipment ETA prediction or private logistics feeds.
 
+## Dashboard preview
+
+![UAE TRADEFLOW INTELLIGENCE interface preview](assets/dashboard-preview.svg)
+
+> This is an illustrative interface preview, not a screenshot of a running deployment. Charts and metrics populate only after the app connects to or receives the official source data.
+
+## Deployment
+
+- **Target Streamlit URL:** [https://uae-tradeflow-intelligence.streamlit.app](https://uae-tradeflow-intelligence.streamlit.app) — reserved as the intended public URL; it is **not live until Community Cloud deployment is completed**.
+- **Deploy from GitHub:** [Open Streamlit Community Cloud](https://share.streamlit.io/).
+- Entrypoint: `app.py` · Branch: `main` · Dependencies: `requirements.txt`.
+- Step-by-step instructions: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
 ## Stack
 Python · Streamlit · Pandas · Plotly · Requests · SDMX REST
 
