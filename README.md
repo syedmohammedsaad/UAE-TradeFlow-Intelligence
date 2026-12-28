@@ -11,6 +11,7 @@ A Streamlit analyst workbench for exploring the UAE's published monthly foreign-
 ## What it supports
 - Annual trade-value trends for 2017–2025 and a separate 2026 YTD view.
 - Monthly trade trends for January–September 2026.
+- Tap-to-select trade indicators (no searchable dropdown or keyboard input).
 - Trade-flow composition across imports, non-oil exports and re-exports.
 - Downloadable annual and monthly source-derived extracts.
 - Explicit coverage labels, source attribution and interpretation limits.
