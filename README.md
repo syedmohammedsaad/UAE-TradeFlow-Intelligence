@@ -3,7 +3,7 @@
 
 A Streamlit analyst workbench for exploring the UAE's published monthly foreign-trade statistics using FCSC / UAE.Stat data.
 
-> **Current data-access status:** The deployed app was tested and displayed HTTP 403 Forbidden from the FCSC SDMX API. The application now surfaces this source error and offers an upload path for an official UAE.Stat CSV/XLSX export. No synthetic trade observations are displayed.
+> **Bundled data:** The dashboard opens with source-derived official FCSC/UAE.Stat extracts: annual totals for 2017–2025 and monthly observations for January–September 2026. The 2026 series is marked year-to-date, not full-year. No synthetic observations are added.
 
 ## Live deployment
 [Open UAE TradeFlow Intelligence](https://uae-tradeflow-intelligence-dejch3hwybssdhewfg5g7b.streamlit.app/)
