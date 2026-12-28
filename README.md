@@ -20,14 +20,12 @@ A Streamlit analyst workbench for exploring the UAE's published monthly foreign-
 - Dataset: **Foreign Trade - Monthly**, dataflow `DF_TRADE_TOT_MTH`, version `5.1.0`.
 - [Official UAE.Stat explorer](https://uaestat.fcsc.gov.ae/vis?df%5Bag%5D=FCSA&df%5Bds%5D=FCSC-RDS&df%5Bid%5D=DF_TRADE_TOT_MTH&df%5Bvs%5D=5.1.0&lc=en).
 
-## Data workflow
-1. The app attempts to retrieve the official FCSC SDMX-CSV endpoint.
-2. If the endpoint rejects the hosted request (observed HTTP 403), the app shows the diagnostic and does not pretend that live data was loaded.
-3. Download the Foreign Trade - Monthly dataset from the official UAE.Stat explorer and upload its CSV/XLSX export.
-4. The parser requires an observation value and time-period field. Source dimensions are retained for filtering.
-5. Export the filtered source records as CSV.
+## Data coverage
+- Annual series: 2017–2025 full-year totals.
+- Monthly series: January–September 2026 (year-to-date).
+- All displayed amounts are AED.
+- The 2026 series is not a complete calendar year.
 
-Uploaded files must be genuine official extracts. Check the export date, unit, dimensions and coverage before using the analysis.
 
 ## Run locally
 ```bash
@@ -39,10 +37,11 @@ streamlit run app.py
 - Entrypoint: `app.py` · Branch: `main` · Dependencies: `requirements.txt`.
 - [Streamlit Community Cloud](https://share.streamlit.io/).
 
-## Dashboard preview
-![TradeFlow dashboard interface preview](assets/dashboard-preview.svg)
+## Data visualisation preview
 
-> This is an illustrative interface preview, not a screenshot of the deployed application. The screenshot supplied during testing shows the live API 403 diagnostic and CSV/XLSX upload fallback, not a populated dashboard.
+![UAE-TradeFlow-Intelligence source-data visualisation](assets/dashboard-preview.svg)
+
+> Static chart preview generated from the bundled repository CSV data. Open the live Streamlit dashboard above for the interactive version.
 
 ## Limitations
 This is aggregate monthly trade statistics, not shipment tracking, container status, customs declarations, vessel AIS or ETA prediction. Month-on-month movement is descriptive, not causal. No missing observations are fabricated or imputed.
