@@ -9,11 +9,11 @@ A Streamlit analyst workbench for exploring the UAE's published monthly foreign-
 [Open UAE TradeFlow Intelligence](https://uae-tradeflow-intelligence-dejch3hwybssdhewfg5g7b.streamlit.app/)
 
 ## What it supports
-- Monthly trade-value trends using source observations.
-- Filtering by dimensions supplied in the source extract.
-- Latest-period review and descriptive month-on-month movement.
-- CSV export of filtered source-derived records.
-- Explicit source attribution and limitations.
+- Annual trade-value trends for 2017–2025 and a separate 2026 YTD view.
+- Monthly trade trends for January–September 2026.
+- Trade-flow composition across imports, non-oil exports and re-exports.
+- Downloadable annual and monthly source-derived extracts.
+- Explicit coverage labels, source attribution and interpretation limits.
 
 ## Official source
 - Publisher: Federal Competitiveness and Statistics Centre (FCSC), UAE.
