@@ -28,12 +28,13 @@ div[data-testid="stMetric"]{background:#101d2d;border:1px solid #253b50;padding:
 <div class="hero"><div class="eyebrow">UAE ECONOMIC INTELLIGENCE · FCSC / UAE.STAT</div><h1>TradeFlow Intelligence</h1><p>Foreign-trade performance · Trade composition · Official statistics</p></div>
 """, unsafe_allow_html=True)
 st.caption("Source: Federal Competitiveness and Statistics Centre (FCSC), UAE.Stat · Currency: AED")
-with st.sidebar:
-    st.header("Explore the data")
-    metric = st.selectbox("Trade indicator", METRICS)
+st.subheader("Explore the data")
+metric = st.radio("Trade indicator", METRICS, horizontal=True, key="trade_metric", help="Tap an indicator to update all charts. No typing or search field is required.")
+with st.expander("Downloads and official source"):
     st.markdown("[Official UAE.Stat dataset](https://uaestat.fcsc.gov.ae/vis?df%5Bag%5D=FCSA&df%5Bds%5D=FCSC-RDS&df%5Bid%5D=DF_TRADE_TOT_MTH&df%5Bvs%5D=5.1.0&lc=en)")
-    st.download_button("Download yearly extract", YEARLY.drop(columns=["year_label"]).to_csv(index=False).encode(), "uae_trade_yearly.csv", "text/csv")
-    st.download_button("Download 2026 monthly extract", MONTHLY.drop(columns=["month_date"]).to_csv(index=False).encode(), "uae_trade_monthly_2026.csv", "text/csv")
+    d1,d2=st.columns(2)
+    d1.download_button("Download yearly extract", YEARLY.drop(columns=["year_label"]).to_csv(index=False).encode(), "uae_trade_yearly.csv", "text/csv", use_container_width=True)
+    d2.download_button("Download 2026 monthly extract", MONTHLY.drop(columns=["month_date"]).to_csv(index=False).encode(), "uae_trade_monthly_2026.csv", "text/csv", use_container_width=True)
 
 latest_month = MONTHLY["month"].iloc[-1]
 y2025 = YEARLY.loc[YEARLY["year"].eq(2025), "Total Trade"]
